@@ -1,3 +1,5 @@
+### This page is extremely outdated. Please see instructions in [Readme.md](https://github.com/friday/Ulauncher-Revived#setup-development-environment) instead
+
 * `python 2.x`
 * `gir1.2-gtk-3.0` - provides Python API for GTK. It is a middleware layer between C libraries and language bindings.
 * `libgtk-3-0 (>= 3.10)` - GTK library
